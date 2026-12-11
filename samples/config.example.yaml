@@ -1,0 +1,16 @@
+# Merge into DeerFlow's config.yaml. Settings come from KURRENTDB_* environment
+# variables (see env.example), not from the plugin entry.
+plugins:
+  - name: kurrentdb
+    package: deerflow-extension-kurrentdb
+    use: deerflow_extension_kurrentdb:install
+    enabled: true
+    required: true
+
+memory:
+  backend_config:
+    storage_class: deerflow_extension_kurrentdb.memory.KurrentdbMemoryStorage
+
+# Single Gateway process; keep database.backend sqlite or postgres for run metadata.
+run_events:
+  backend: kurrent
