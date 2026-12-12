@@ -8,7 +8,7 @@ behaviour
 
 ```bash
 cd /path/to/deer-flow/backend
-PYTHONPATH=.:tests uv run --with kurrentdbclient --with kurrent-agent-schema pytest /path/to/this/repo/tests -q
+PYTHONPATH=. uv run --with kurrentdbclient --with kurrent-agent-schema pytest /path/to/this/repo/tests -q
 # live server: see the docstring of tests/test_kurrentdb_extension_live.py
 docker compose -f docker-compose.kurrentdb.yaml config -q
 ```

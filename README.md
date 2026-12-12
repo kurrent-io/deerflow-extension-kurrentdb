@@ -349,13 +349,13 @@ hook:
 
 ```bash
 cd /path/to/deer-flow/backend
-PYTHONPATH=.:tests uv run --with kurrentdbclient --with kurrent-agent-schema \
+PYTHONPATH=. uv run --with kurrentdbclient --with kurrent-agent-schema \
   pytest /path/to/deerflow-extension-kurrentdb/tests -q
 ```
 
-`PYTHONPATH=.:tests` is needed because the run-event suite subclasses
-DeerFlow's own store contract tests (`tests/test_run_event_store.py`) and the
-memory suite uses its router test helper.
+The run-event suite subclasses DeerFlow's own store contract tests
+(`tests/test_run_event_store.py`) and the memory suite uses its router test
+helper; `tests/conftest.py` finds both next to the host's `app` package.
 
 CI does the same against the DeerFlow commit pinned in
 `.github/workflows/ci.yml`, then runs the live suite against a KurrentDB
