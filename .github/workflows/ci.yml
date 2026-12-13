@@ -16,7 +16,7 @@ env:
   # hook branch on the kurrent-io fork. Move it to bytedance/deer-flow at the
   # first release tag that ships the hook.
   DEERFLOW_REPOSITORY: kurrent-io/deer-flow
-  DEERFLOW_REF: 23279de3d8731e592e2c9d517bcf8bfd26148535
+  DEERFLOW_REF: 44a56a806febed81b85e7cd29461b79e6bb846b3
 
 jobs:
   test:
