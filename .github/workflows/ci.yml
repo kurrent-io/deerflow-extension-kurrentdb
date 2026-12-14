@@ -12,11 +12,10 @@ permissions:
 
 env:
   # DeerFlow commit the suites run against. It must contain the run_event_store
-  # extension hook, which is still under review upstream, so this points at the
-  # hook branch on the kurrent-io fork. Move it to bytedance/deer-flow at the
-  # first release tag that ships the hook.
-  DEERFLOW_REPOSITORY: kurrent-io/deer-flow
-  DEERFLOW_REF: 44a56a806febed81b85e7cd29461b79e6bb846b3
+  # extension hook, which no release tag ships yet. Move it to the first release
+  # tag that does.
+  DEERFLOW_REPOSITORY: bytedance/deer-flow
+  DEERFLOW_REF: 12879a7bda802721cd405aec03e7beb4c6ff66ba
 
 jobs:
   test:
