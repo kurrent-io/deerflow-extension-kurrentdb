@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.0 (unreleased)
+## 0.1.0
 
 - DeerMem `MemoryStorage` provider that stores memory in KurrentDB streams
 - `kurrent` run-event store, selected with `run_events.backend: kurrent`

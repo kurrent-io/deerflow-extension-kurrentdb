@@ -19,7 +19,7 @@ Install from the root of your DeerFlow checkout. This also adds the `plugins:`
 entry:
 
 ```sh
-make extension-install SOURCE="git+https://github.com/kurrent-io/deerflow-extension-kurrentdb"
+make extension-install SOURCE="deerflow-extension-kurrentdb"
 ```
 
 It needs a DeerFlow that has the `run_event_store` extension hook
